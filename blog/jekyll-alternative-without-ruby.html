@@ -4,8 +4,8 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JKP840CDJS"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JKP840CDJS');</script>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jekyll Alternative Without Ruby Blog Without the Build System | Thooval Blog</title>
-  <meta name="description" content="Jekyll is dead weight for a personal blog. Here's how thousands of developers are blogging without Ruby, Bundler, or a single terminal command and publishing to GitHub Pages for free.">
+  <title>Jekyll Alternative Without Ruby for GitHub Pages | Thooval</title>
+  <meta name="description" content="Want a GitHub Pages blog without Ruby or Bundler? Compare the traditional Jekyll workflow with a Mac app that handles building and publishing for you.">
   <meta name="keywords" content="jekyll alternative without ruby, blog without jekyll, jekyll too complicated, github pages without jekyll, replace jekyll blog">
   <link rel="canonical" href="https://thooval.ink/blog/jekyll-alternative-without-ruby.html">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,8 +38,8 @@
     <article class="container section-padding" style="max-width:800px;padding-top:0;">
       <header class="article-header fade-up">
         <span style="font-size:.9rem;color:#635BFF;font-weight:600;letter-spacing:.05em;text-transform:uppercase;">Tooling</span>
-        <h1 style="margin-top:1rem;margin-bottom:1rem;font-size:clamp(1.8rem,5vw,2.5rem);">Jekyll Is Dead Weight: How Developers Are Blogging Without Ruby in 2025</h1>
-        <p style="font-size:1.2rem;color:#4F566B;max-width:700px;line-height:1.6;">Jekyll still powers millions of GitHub Pages blogs but the developer experience of setting it up is genuinely hostile to people whose goal is to write, not configure a build system.</p>
+        <h1 style="margin-top:1rem;margin-bottom:1rem;font-size:clamp(1.8rem,5vw,2.5rem);">A Jekyll Alternative Without Ruby for GitHub Pages</h1>
+        <p style="font-size:1.2rem;color:#4F566B;max-width:700px;line-height:1.6;">Jekyll is powerful and deeply integrated with GitHub Pages. But if your goal is simply to write a personal blog, maintaining Ruby and a build system may be more workflow than you need.</p>
         <div class="author-meta">
           <div style="width:48px;height:48px;border-radius:50%;background:#635BFF;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:1.2rem;">A</div>
           <div><div style="font-weight:600;color:#1A1F36;">Akhil K Thomas</div><div style="font-size:.9rem;color:#8898AA;">Published April 4, 2026 · 7 min read</div></div>
@@ -47,11 +47,11 @@
       </header>
       <div class="article-content fade-up delay-1">
         <p>Jekyll was released in 2008. It was innovative a static site generator that worked natively with GitHub Pages. In 2008, if you wanted a developer blog, you either ran WordPress on a VPS or you built your own system. Jekyll was a genuine breakthrough.</p>
-        <p>Seventeen years later, Jekyll's core architecture hasn't changed. It still requires Ruby. It still requires Bundler. It still uses Liquid templates. And it's still the default tool that GitHub recommends for Pages largely due to institutional inertia, not because it's the best option available in 2025.</p>
+        <p>Jekyll still uses Ruby, Bundler, and Liquid templates. That stack remains a good fit for developers who want theme and template control, but it is not the only way to publish a blog on GitHub Pages in 2026.</p>
 
         <h2>The Ruby Problem Is Real</h2>
         <p>If you're on macOS Sequoia and you try to set up a Jekyll blog from scratch, here's what's likely to happen: macOS ships with a system Ruby that is explicitly not meant for user applications. You'll need to install <code>rbenv</code> or <code>rvm</code> to manage Ruby versions. You'll install a Jekyll-compatible version of Ruby. You'll run <code>gem install bundler jekyll</code>. Then a gem dependency will conflict with a native extension, and you'll spend 45 minutes on Stack Overflow.</p>
-        <p>This is not a hypothetical. It's the consistent experience documented in dozens of "how to set up Jekyll" forum threads every year. The friction barrier is real, and it disproportionately affects people who simply want to blog not people who want to learn Ruby dependency management.</p>
+        <p>The setup is manageable if you already work in Ruby. For everyone else, it introduces a second toolchain before the first post is written.</p>
 
         <h2>The Liquid Template Trap</h2>
         <p>Once you've survived the Ruby setup, you have to maintain Jekyll's Liquid templating system. Liquid is a templating language designed to be sandboxed and secure. It's also extremely unforgiving: an unclosed tag in a layout file silently breaks every page that extends it. A configuration error in <code>_config.yml</code> prevents the build from running entirely.</p>
@@ -84,7 +84,7 @@
 
         <h2>When Jekyll Still Makes Sense</h2>
         <p>Jekyll isn't obsolete for every use case. If you're building a documentation site with deep customization needs custom themes, plugins, complex taxonomies Jekyll's templating power is genuine. If you're a Ruby developer who's comfortable in the ecosystem, the tooling feels natural.</p>
-        <p>But for a personal blog focused on writing? Jekyll's overhead-to-value ratio is deeply unfavorable in 2025. The ecosystem has moved on and so have the developers who just want to write.</p>
+        <p>For a personal blog focused mainly on writing, a desktop app can offer a shorter path: keep the posts local, build the website automatically, and publish it to GitHub Pages when you are ready.</p>
         <p>See the full <a href="../alternatives/jekyll-alternative/index.html" style="color:#635BFF;font-weight:500;">Jekyll alternative comparison →</a></p>
       </div>
     </article>

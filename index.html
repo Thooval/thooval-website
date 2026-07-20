@@ -11,27 +11,31 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Thooval - Free Open-Source Desktop Blogging App</title>
-  <meta name="description" content="A free, open-source desktop blogging app for developers. Create, manage, and publish your blog from your Mac through GitHub Pages.">
+  <title>Thooval: Free Mac Blogging App for Developers</title>
+  <meta name="description" content="Write, manage, and publish a developer blog from one free Mac app. Keep drafts local and publish to your own GitHub Pages site in one click.">
   <meta name="keywords" content="free desktop blogging app, open source blogging app, blogging app for developers, Mac blog editor, GitHub Pages publishing app">
   <link rel="canonical" href="https://thooval.ink/">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://thooval.ink/">
-  <meta property="og:title" content="Thooval - Free Open-Source Desktop Blogging App">
-  <meta property="og:description" content="Create, manage, and publish your developer blog from your Mac. Free, open source, and powered by GitHub Pages.">
+  <meta property="og:title" content="Thooval: Free Mac Blogging App for Developers">
+  <meta property="og:description" content="Write, manage, and publish your developer blog from one focused Mac app. Free, open source, and hosted with GitHub Pages.">
   <meta property="og:image" content="https://thooval.ink/assets/thooval_editor_mockup.png">
 
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://thooval.ink/">
-  <meta property="twitter:title" content="Thooval - Free Open-Source Desktop Blogging App">
-  <meta property="twitter:description" content="Create, manage, and publish your developer blog from your Mac. Free, open source, and powered by GitHub Pages.">
+  <meta property="twitter:title" content="Thooval: Free Mac Blogging App for Developers">
+  <meta property="twitter:description" content="Write, manage, and publish your developer blog from one focused Mac app.">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Thooval",
+    "url": "https://thooval.ink/",
+    "downloadUrl": "https://github.com/Thooval/thooval-macos/releases/download/v0.1.1/Thooval_0.1.1_universal.dmg",
+    "softwareVersion": "0.1.1",
+    "isAccessibleForFree": true,
     "operatingSystem": "macOS",
     "applicationCategory": "DeveloperApplication",
     "offers": {
@@ -39,7 +43,7 @@
       "price": "0",
       "priceCurrency": "USD"
     },
-    "description": "Thooval is a free, open-source desktop blogging app for developers and indie founders that publishes through the user's GitHub account.",
+    "description": "A free, open-source Mac blogging app for developers and indie founders. Write locally and publish to your own GitHub Pages website in one click.",
     "author": {
       "@type": "Person",
       "name": "Akhil K Thomas"
@@ -632,6 +636,23 @@
       margin-top: auto;
     }
 
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .faq-card {
+      padding: 1.35rem;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.86);
+    }
+
+    .faq-card h3 { font-size: 1.02rem; margin-bottom: 0.45rem; }
+    .faq-card p { font-size: 0.9rem; line-height: 1.65; }
+    .faq-card a { color: var(--accent-strong); font-weight: 800; }
+
     .fit-grid {
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
@@ -770,7 +791,8 @@
 
       .proof-panel,
       .route-grid,
-      .feature-grid { grid-template-columns: 1fr; }
+      .feature-grid,
+      .faq-grid { grid-template-columns: 1fr; }
 
       .floating-stats {
         position: static;
@@ -832,7 +854,7 @@
         <span>Thooval</span>
       </a>
       <div class="nav-links">
-        <a href="#why">Why it exists</a>
+        <a href="#why">How it works</a>
         <a href="#features">Features</a>
         <a href="#fit">Who it's for</a>
         <a href="blog/index.html">Guides</a>
@@ -846,10 +868,10 @@
       <div>
         <div class="eyebrow">
           <span class="eyebrow-dot"></span>
-          Free and open-source desktop blogging
+          Free Mac blogging app for developers
         </div>
         <h1>Your entire developer blog, right on your Mac.</h1>
-        <p class="hero-copy">Thooval is a desktop blogging app for developers and indie founders. Write posts, manage drafts, and publish your blog through your GitHub account in one click.</p>
+        <p class="hero-copy">Write posts, organize drafts, and publish to your own website from one focused desktop app. Thooval keeps your writing on your Mac and puts finished posts online with one click.</p>
         <div class="hero-actions">
           <a href="https://github.com/Thooval/thooval-macos/releases/download/v0.1.1/Thooval_0.1.1_universal.dmg" class="cta cta-primary">Download Free</a>
           <a href="#why" class="cta cta-secondary">See How It Works</a>
@@ -873,7 +895,7 @@
 
       <div class="hero-visual">
         <div class="hero-screenshot">
-          <img src="assets/thooval_editor_mockup.png" alt="Thooval editor">
+          <img src="assets/thooval_editor_mockup.png" alt="Thooval Mac blogging app showing a developer blog post in the visual editor">
         </div>
         <div class="floating-stats">
           <div class="status-badge">
@@ -903,13 +925,13 @@
   <section class="section" id="why">
     <div class="container">
       <div class="section-intro">
-        <div class="section-kicker">Why it exists</div>
-        <h2>Your blog can live on your Mac—not inside another platform.</h2>
-        <p>Thooval brings content management, writing, and publishing into one desktop app. Your posts stay local, your blog belongs to you, and GitHub Pages puts it online.</p>
+        <div class="section-kicker">How it works</div>
+        <h2>From idea to published post in three simple steps.</h2>
+        <p>Write in a clean Mac app, keep every post organized on your computer, then click Publish. Thooval handles the path to your GitHub Pages website.</p>
       </div>
       <div class="split-panel">
         <div class="workflow-card bad">
-          <h3>The hosted-platform way</h3>
+          <h3>With a typical website platform</h3>
           <ol>
             <li><span>1.</span> Create another platform account.</li>
             <li><span>2.</span> Write inside a browser dashboard.</li>
@@ -919,11 +941,11 @@
           </ol>
         </div>
         <div class="workflow-card good">
-          <h3>The Thooval way</h3>
+          <h3>With Thooval</h3>
           <ul>
             <li><span>1.</span> Open Thooval.</li>
-            <li><span>2.</span> Write the post.</li>
-            <li><span>3.</span> Click Publish.</li>
+            <li><span>2.</span> Write and organize your posts.</li>
+            <li><span>3.</span> Click Publish to update your website.</li>
             <li><span>4.</span> Share your live blog.</li>
           </ul>
         </div>
@@ -967,8 +989,8 @@
     <div class="container">
       <div class="section-intro">
         <div class="section-kicker">Start here</div>
-        <h2>Start the developer blog you keep postponing.</h2>
-        <p>Whether you are creating your first blog or simplifying an existing workflow, Thooval keeps the entire process on your desktop.</p>
+        <h2>A writing app with a publish button—not another website builder.</h2>
+        <p>Thooval is for people who like focused desktop editors but also want their writing to become a real, public blog without stitching together several tools.</p>
       </div>
       <div class="route-grid">
         <article class="route-card">
@@ -977,9 +999,9 @@
           <a href="use-cases/github-pages-blog/index.html">See the publishing workflow</a>
         </article>
         <article class="route-card">
-          <h3>I already write in another app</h3>
-          <p>See why combining writing and publishing makes it easier to keep your blog active.</p>
-          <a href="alternatives/typora-alternative/index.html">See why Thooval is different</a>
+          <h3>I use Typora or another editor</h3>
+          <p>Compare a writing-only workflow with an editor that can publish the finished post too.</p>
+          <a href="alternatives/typora-alternative/index.html">Compare Thooval with Typora</a>
         </article>
         <article class="route-card">
           <h3>I want to learn before I start</h3>
@@ -1048,6 +1070,21 @@
     </div>
   </section>
 
+  <section class="section" id="questions">
+    <div class="container">
+      <div class="section-intro">
+        <div class="section-kicker">Common questions</div>
+        <h2>Everything you need to know before you publish.</h2>
+      </div>
+      <div class="faq-grid">
+        <article class="faq-card"><h3>Do I need to buy hosting?</h3><p>No. Thooval publishes to GitHub Pages, which hosts public websites for free. <a href="use-cases/github-pages-blog/index.html">See how publishing works</a>.</p></article>
+        <article class="faq-card"><h3>Do I need to use the Terminal?</h3><p>No. After you connect your GitHub account, writing, managing posts, and publishing all happen inside Thooval.</p></article>
+        <article class="faq-card"><h3>Who owns my posts and website?</h3><p>You do. Your drafts stay on your Mac, and the published website lives in a GitHub repository under your account.</p></article>
+        <article class="faq-card"><h3>Is Thooval really free and open source?</h3><p>Yes. There is no subscription or license key. You can download the app and <a href="https://github.com/Thooval/thooval-macos">inspect the source on GitHub</a>.</p></article>
+      </div>
+    </div>
+  </section>
+
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-copy">
@@ -1061,7 +1098,7 @@
           </span>
           <span>Thooval</span>
         </a>
-        <p>A free, open-source desktop blogging app for developers and indie founders. Build locally and publish through GitHub.</p>
+        <p>A free, open-source Mac blogging app for developers and indie founders. Write locally and publish to your own website.</p>
       </div>
       <div class="footer-links">
         <a href="blog/index.html">Guides</a>
