@@ -11,21 +11,21 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Thooval - GitHub Pages Blog App for Mac</title>
-  <meta name="description" content="The easiest way to run a GitHub Pages blog on macOS. Write in a Typora-style Markdown editor and publish in one click. No Jekyll. No CI. $15 one-time.">
-  <meta name="keywords" content="github pages blog app mac, typora alternative mac publish blog, github pages editor macos, markdown blog app mac, jekyll alternative mac">
+  <title>Thooval - Free Open-Source Desktop Blogging App</title>
+  <meta name="description" content="A free, open-source desktop blogging app for developers. Create, manage, and publish your blog from your Mac through GitHub Pages.">
+  <meta name="keywords" content="free desktop blogging app, open source blogging app, blogging app for developers, Mac blog editor, GitHub Pages publishing app">
   <link rel="canonical" href="https://thooval.ink/">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://thooval.ink/">
-  <meta property="og:title" content="Thooval - GitHub Pages Blog App for Mac">
-  <meta property="og:description" content="Write in a live WYSIWYG editor and publish to GitHub Pages in one click. No Jekyll. No CI. No monthly fees. $15 one-time.">
+  <meta property="og:title" content="Thooval - Free Open-Source Desktop Blogging App">
+  <meta property="og:description" content="Create, manage, and publish your developer blog from your Mac. Free, open source, and powered by GitHub Pages.">
   <meta property="og:image" content="https://thooval.ink/assets/thooval_editor_mockup.png">
 
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://thooval.ink/">
-  <meta property="twitter:title" content="Thooval - GitHub Pages Blog App for Mac">
-  <meta property="twitter:description" content="Write in a live WYSIWYG editor and publish to GitHub Pages in one click. No Jekyll. No CI. No monthly fees. $15 one-time.">
+  <meta property="twitter:title" content="Thooval - Free Open-Source Desktop Blogging App">
+  <meta property="twitter:description" content="Create, manage, and publish your developer blog from your Mac. Free, open source, and powered by GitHub Pages.">
 
   <script type="application/ld+json">
   {
@@ -33,13 +33,13 @@
     "@type": "SoftwareApplication",
     "name": "Thooval",
     "operatingSystem": "macOS",
-    "applicationCategory": "TextEditor",
+    "applicationCategory": "DeveloperApplication",
     "offers": {
       "@type": "Offer",
-      "price": "15",
+      "price": "0",
       "priceCurrency": "USD"
     },
-    "description": "Thooval is a macOS app for running a GitHub Pages blog with a live WYSIWYG Markdown editor and one-click publishing. $15 one-time.",
+    "description": "Thooval is a free, open-source desktop blogging app for developers and indie founders that publishes through the user's GitHub account.",
     "author": {
       "@type": "Person",
       "name": "Akhil K Thomas"
@@ -49,7 +49,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -57,10 +57,10 @@
     :root {
       --bg: #ffffff;
       --paper: #ffffff;
-      --paper-soft: #f6f9fc;
-      --ink: #1a1f36;
-      --muted: #4f566b;
-      --line: #e3e8ee;
+      --paper-soft: #f7f8fc;
+      --ink: #171a2b;
+      --muted: #5c6275;
+      --line: #e4e7ef;
       --accent: #635bff;
       --accent-strong: #5851df;
       --accent-soft: #f0efff;
@@ -71,9 +71,9 @@
       --radius-md: 18px;
       --radius-lg: 28px;
       --radius-pill: 999px;
-      --shadow-sm: 0 10px 24px rgba(40, 30, 10, 0.08);
-      --shadow-lg: 0 24px 60px rgba(40, 30, 10, 0.12);
-      --max-w: 1180px;
+      --shadow-sm: 0 10px 28px rgba(25, 30, 55, 0.07);
+      --shadow-lg: 0 28px 70px rgba(25, 30, 55, 0.13);
+      --max-w: 1120px;
       --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       --font-serif: 'Fraunces', Georgia, serif;
     }
@@ -87,18 +87,25 @@
         var(--bg);
       color: var(--ink);
       font-family: var(--font-sans);
-      line-height: 1.65;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
 
     img { display: block; max-width: 100%; }
     a { color: inherit; text-decoration: none; }
 
-    h1, h2, h3 {
+    h1, h2 {
       font-family: var(--font-serif);
       font-weight: 700;
       line-height: 1.08;
       letter-spacing: -0.03em;
+    }
+
+    h3 {
+      font-family: var(--font-sans);
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.025em;
     }
 
     p { color: var(--muted); }
@@ -111,7 +118,12 @@
       font-size: 0.9em;
     }
 
-    .container { width: min(var(--max-w), calc(100% - 2.5rem)); margin: 0 auto; }
+    .container { width: min(var(--max-w), calc(100% - 3rem)); margin: 0 auto; }
+
+    :focus-visible {
+      outline: 3px solid rgba(99, 91, 255, 0.34);
+      outline-offset: 3px;
+    }
 
     .nav {
       position: sticky;
@@ -123,11 +135,11 @@
     }
 
     .nav-inner {
-      min-height: 78px;
+      min-height: 72px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 1.5rem;
+      gap: 1.35rem;
     }
 
     .brand {
@@ -187,11 +199,12 @@
       align-items: center;
       justify-content: center;
       gap: 0.6rem;
-      padding: 0.95rem 1.45rem;
+      min-height: 48px;
+      padding: 0.82rem 1.35rem;
       border-radius: var(--radius-pill);
-      font-size: 0.97rem;
+      font-size: 0.94rem;
       font-weight: 800;
-      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .cta-primary {
@@ -214,16 +227,24 @@
     .cta-secondary:hover {
       transform: translateY(-2px);
       background: #fff;
+      border-color: rgba(99, 91, 255, 0.28);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cta-github svg {
+      width: 1.15rem;
+      height: 1.15rem;
+      flex: 0 0 auto;
     }
 
     .hero {
-      padding: 4.5rem 0 3rem;
+      padding: 4.25rem 0 3.25rem;
     }
 
     .hero-shell {
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 3rem;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: clamp(2.5rem, 5vw, 4.5rem);
       align-items: center;
     }
 
@@ -231,16 +252,16 @@
       display: inline-flex;
       align-items: center;
       gap: 0.55rem;
-      padding: 0.45rem 0.85rem;
+      padding: 0.42rem 0.78rem;
       border-radius: var(--radius-pill);
       border: 1px solid rgba(99, 91, 255, 0.16);
       background: rgba(255, 255, 255, 0.82);
-      font-size: 0.76rem;
+      font-size: 0.72rem;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--accent-strong);
-      margin-bottom: 1.3rem;
+      margin-bottom: 1.15rem;
     }
 
     .eyebrow-dot {
@@ -251,32 +272,33 @@
     }
 
     .hero h1 {
-      font-size: clamp(3rem, 6vw, 5.45rem);
-      margin-bottom: 1.2rem;
+      font-size: clamp(2.8rem, 4.6vw, 4.1rem);
+      margin-bottom: 1.15rem;
       max-width: 11ch;
     }
 
     .hero-copy {
-      font-size: 1.12rem;
-      max-width: 60ch;
-      margin-bottom: 1.7rem;
+      font-size: clamp(0.98rem, 1.3vw, 1.04rem);
+      line-height: 1.72;
+      max-width: 56ch;
+      margin-bottom: 1.55rem;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.9rem;
-      margin-bottom: 1.1rem;
+      gap: 0.75rem;
+      margin-bottom: 1.15rem;
     }
 
     .hero-meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.9rem 1.2rem;
-      font-size: 0.92rem;
+      gap: 0.65rem 1rem;
+      font-size: 0.83rem;
       font-weight: 700;
       color: var(--muted);
-      margin-bottom: 1.8rem;
+      margin-bottom: 1.55rem;
     }
 
     .hero-meta span {
@@ -285,28 +307,38 @@
       gap: 0.45rem;
     }
 
+    .hero-meta span::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
     .hero-note {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 1rem;
+      gap: 0.8rem;
     }
 
     .mini-card {
       background: rgba(255, 255, 255, 0.88);
       border: 1px solid var(--line);
-      border-radius: var(--radius-md);
-      padding: 1rem 1.05rem;
+      border-radius: 16px;
+      padding: 0.9rem 1rem;
+      box-shadow: 0 6px 20px rgba(25, 30, 55, 0.04);
     }
 
     .mini-card strong {
       display: block;
-      font-size: 0.94rem;
+      font-size: 0.88rem;
       margin-bottom: 0.25rem;
     }
 
     .mini-card p {
-      font-size: 0.92rem;
-      line-height: 1.6;
+      font-size: 0.84rem;
+      line-height: 1.55;
     }
 
     .hero-visual {
@@ -314,9 +346,9 @@
     }
 
     .hero-screenshot {
-      border-radius: 8px;
+      border-radius: 17px;
       overflow: hidden;
-      box-shadow: 0 28px 60px rgba(26, 31, 54, 0.22);
+      box-shadow: 0 24px 55px rgba(26, 31, 54, 0.18);
       display: block;
       width: 100%;
     }
@@ -329,9 +361,9 @@
 
     .floating-stats {
       position: absolute;
-      right: -1.2rem;
-      bottom: 2rem;
-      width: 210px;
+      right: -1rem;
+      bottom: 1.6rem;
+      width: 205px;
       background: rgba(26, 31, 54, 0.88);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
@@ -386,46 +418,63 @@
     }
 
     .proof-strip {
-      padding: 1rem 0 3.5rem;
+      padding: 0.75rem 0 3.75rem;
     }
 
     .proof-panel {
       background: rgba(255, 255, 255, 0.82);
       border: 1px solid var(--line);
-      border-radius: 24px;
-      padding: 1.1rem 1.3rem;
+      border-radius: 20px;
+      padding: 1.2rem 1.35rem;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 1rem;
+      gap: 1.3rem;
+      box-shadow: var(--shadow-sm);
     }
 
     .proof-item {
       display: flex;
-      gap: 0.8rem;
+      gap: 0.75rem;
       align-items: flex-start;
+    }
+
+    .proof-item::before {
+      content: '✓';
+      width: 24px;
+      height: 24px;
+      flex: 0 0 24px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 0.75rem;
+      font-weight: 800;
+      margin-top: 0.05rem;
     }
 
     .proof-item b {
       display: block;
       margin-bottom: 0.15rem;
-      font-size: 0.96rem;
+      font-size: 0.9rem;
     }
 
     .proof-item p {
-      font-size: 0.9rem;
+      font-size: 0.84rem;
       line-height: 1.55;
     }
 
     .section {
-      padding: 5.5rem 0;
+      padding: 5rem 0;
       border-top: 1px solid rgba(227, 232, 238, 0.72);
     }
 
     .section:first-of-type { border-top: 0; }
 
     .section-intro {
-      max-width: 760px;
-      margin-bottom: 2.4rem;
+      max-width: 720px;
+      margin-bottom: 2.15rem;
     }
 
     .section-kicker {
@@ -439,30 +488,31 @@
     }
 
     .section h2 {
-      font-size: clamp(2rem, 3.4vw, 3.4rem);
-      margin-bottom: 0.8rem;
+      font-size: clamp(2rem, 3.6vw, 3.15rem);
+      margin-bottom: 0.85rem;
     }
 
     .section-intro p {
-      font-size: 1.06rem;
+      font-size: 1rem;
+      line-height: 1.72;
       max-width: 58ch;
     }
 
     .split-panel {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 1.3rem;
+      gap: 1rem;
     }
 
     .workflow-card {
-      border-radius: 24px;
-      padding: 1.7rem;
+      border-radius: 22px;
+      padding: 1.5rem;
       border: 1px solid var(--line);
       background: rgba(255, 255, 255, 0.84);
     }
 
     .workflow-card h3 {
-      font-size: 1.45rem;
+      font-size: 1.2rem;
       margin-bottom: 1rem;
     }
 
@@ -471,15 +521,15 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 0.8rem;
+      gap: 0.65rem;
     }
 
     .workflow-card li {
-      padding: 0.9rem 1rem;
-      border-radius: 16px;
+      padding: 0.78rem 0.9rem;
+      border-radius: 13px;
       background: rgba(246, 249, 252, 0.85);
       color: var(--ink);
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       font-weight: 600;
     }
 
@@ -489,90 +539,117 @@
       margin-right: 0.45rem;
     }
 
-    .workflow-card.bad { background: rgba(254, 226, 226, 0.45); }
-    .workflow-card.good { background: rgba(240, 239, 255, 0.72); }
+    .workflow-card.bad { background: rgba(254, 242, 242, 0.82); }
+    .workflow-card.good { background: rgba(240, 239, 255, 0.72); border-color: rgba(99, 91, 255, 0.18); }
+
+    #features {
+      background: linear-gradient(180deg, rgba(247, 248, 252, 0.72), rgba(255, 255, 255, 0.96));
+    }
 
     .feature-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 1.2rem;
+      gap: 1rem;
     }
 
     .feature-card {
       background: rgba(255, 255, 255, 0.84);
       border: 1px solid var(--line);
-      border-radius: 22px;
-      padding: 1.4rem;
+      border-radius: 20px;
+      padding: 1.35rem;
+      box-shadow: 0 8px 24px rgba(25, 30, 55, 0.04);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(99, 91, 255, 0.22);
+      box-shadow: var(--shadow-sm);
     }
 
     .feature-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 14px;
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       margin-bottom: 0.9rem;
       background: linear-gradient(135deg, var(--accent-soft), var(--warm-soft));
-      font-size: 1.05rem;
+      color: var(--accent-strong);
+    }
+
+    .feature-icon svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
     .feature-card h3 {
-      font-size: 1.2rem;
+      font-size: 1.08rem;
       margin-bottom: 0.45rem;
     }
 
     .feature-card p {
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       line-height: 1.65;
     }
 
     .route-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 1.2rem;
+      gap: 1rem;
     }
 
     .route-card {
       background: rgba(255, 255, 255, 0.84);
       border: 1px solid var(--line);
-      border-radius: 22px;
-      padding: 1.5rem;
+      border-radius: 20px;
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      min-height: 215px;
     }
 
     .route-card h3 {
-      font-size: 1.28rem;
+      font-size: 1.08rem;
       margin-bottom: 0.55rem;
     }
 
     .route-card p {
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       margin-bottom: 1rem;
     }
 
     .route-card a {
       color: var(--accent-strong);
       font-weight: 800;
+      font-size: 0.88rem;
+      margin-top: auto;
     }
 
     .fit-grid {
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
-      gap: 1.2rem;
+      gap: 1rem;
     }
 
     .fit-card,
     .pricing-card {
       background: rgba(255, 255, 255, 0.88);
       border: 1px solid var(--line);
-      border-radius: 26px;
-      padding: 1.8rem;
+      border-radius: 24px;
+      padding: 1.65rem;
       box-shadow: var(--shadow-sm);
     }
 
     .fit-card h3,
     .pricing-card h3 {
-      font-size: 1.55rem;
+      font-size: 1.35rem;
       margin-bottom: 0.75rem;
     }
 
@@ -610,6 +687,8 @@
 
     .pricing-card {
       background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(246, 249, 252, 0.96));
+      border-color: rgba(99, 91, 255, 0.2);
+      box-shadow: 0 18px 45px rgba(99, 91, 255, 0.1);
     }
 
     .price {
@@ -628,28 +707,29 @@
 
     .price strong {
       font-family: var(--font-serif);
-      font-size: 4.8rem;
+      font-size: 4.35rem;
       line-height: 0.95;
       letter-spacing: -0.05em;
     }
 
     .pricing-note {
-      font-size: 0.95rem;
+      font-size: 0.9rem;
+      line-height: 1.65;
       margin-bottom: 1rem;
     }
 
     .pricing-list {
       list-style: none;
       display: grid;
-      gap: 0.75rem;
+      gap: 0.6rem;
       margin: 1.15rem 0 1.45rem;
     }
 
     .pricing-list li {
-      padding: 0.85rem 0.95rem;
-      border-radius: 16px;
+      padding: 0.72rem 0.85rem;
+      border-radius: 13px;
       background: rgba(240, 239, 255, 0.46);
-      font-size: 0.94rem;
+      font-size: 0.88rem;
       color: var(--ink);
       font-weight: 700;
     }
@@ -697,16 +777,44 @@
         width: 100%;
         margin-top: 1rem;
       }
+
+      .hero h1 { max-width: 12ch; }
+      .hero-visual { max-width: 760px; margin: 0 auto; }
+      .route-card { min-height: auto; }
     }
 
     @media (max-width: 720px) {
+      .container { width: min(var(--max-w), calc(100% - 1.5rem)); }
+      .nav-inner { min-height: 66px; }
+      .brand-mark { width: 34px; height: 34px; border-radius: 10px; }
       .nav-links a:not(.nav-buy) { display: none; }
-      .hero { padding: 3.2rem 0 2.5rem; }
-      .hero h1 { max-width: 12ch; }
+      .nav-links a.nav-buy { padding: 0.55rem 0.95rem; font-size: 0.82rem; min-height: 40px; }
+      .hero { padding: 2.8rem 0 2.2rem; }
+      .hero h1 { font-size: clamp(2.65rem, 13vw, 3.5rem); max-width: 11ch; }
       .hero-note { grid-template-columns: 1fr; }
       .proof-panel { padding: 1rem; }
-      .section { padding: 4rem 0; }
+      .proof-strip { padding-bottom: 2.75rem; }
+      .section { padding: 3.8rem 0; }
+      .section-intro { margin-bottom: 1.75rem; }
+      .workflow-card, .feature-card, .route-card, .fit-card, .pricing-card { padding: 1.25rem; }
       .price strong { font-size: 4rem; }
+    }
+
+    @media (max-width: 520px) {
+      .eyebrow { font-size: 0.66rem; letter-spacing: 0.065em; }
+      .hero-actions { display: grid; grid-template-columns: 1fr; }
+      .hero-actions .cta { width: 100%; }
+      .hero-meta { display: grid; gap: 0.55rem; }
+      .floating-stats { border-radius: 16px; }
+      .proof-panel { gap: 1rem; }
+      .section h2 { font-size: 2rem; }
+      .fit-list li { gap: 0.55rem; }
+      .footer { padding: 2rem 0 2.5rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
     }
   </style>
 </head>
@@ -728,7 +836,7 @@
         <a href="#features">Features</a>
         <a href="#fit">Who it's for</a>
         <a href="blog/index.html">Guides</a>
-        <a href="https://thooval.lemonsqueezy.com/checkout/buy/d2df0a08-9412-4730-8147-a3fbfa86993d" class="cta cta-primary nav-buy">Buy License $15</a>
+        <a href="https://github.com/Thooval/thooval-macos/releases/download/v0.1.0/Thooval_0.1.0_universal.dmg" class="cta cta-primary nav-buy">Download Free</a>
       </div>
     </div>
   </nav>
@@ -738,27 +846,27 @@
       <div>
         <div class="eyebrow">
           <span class="eyebrow-dot"></span>
-          Built for GitHub Pages on macOS
+          Free and open-source desktop blogging
         </div>
-        <h1>A better way to write and publish your blog.</h1>
-        <p class="hero-copy">Thooval gives you a Typora-like Markdown editor with a real publish button. Write locally, keep your posts as plain <code>.md</code> files, and push straight to GitHub Pages without Jekyll, CI pipelines, or CMS overhead.</p>
+        <h1>Your entire developer blog, right on your Mac.</h1>
+        <p class="hero-copy">Thooval is a desktop blogging app for developers and indie founders. Write posts, manage drafts, and publish your blog through your GitHub account in one click.</p>
         <div class="hero-actions">
-          <a href="https://thooval.lemonsqueezy.com/checkout/buy/d2df0a08-9412-4730-8147-a3fbfa86993d" class="cta cta-primary">Buy Lifetime License $15</a>
-          <a href="https://github.com/akhilkurisinkal/thooval-releases/releases/download/v.1.0.0/Thooval_1.0.0_universal.dmg" class="cta cta-secondary">Download 7-day Trial</a>
+          <a href="https://github.com/Thooval/thooval-macos/releases/download/v0.1.0/Thooval_0.1.0_universal.dmg" class="cta cta-primary">Download Free</a>
+          <a href="#why" class="cta cta-secondary">See How It Works</a>
         </div>
         <div class="hero-meta">
-          <span>macOS 12+</span>
-          <span>$15 one-time</span>
-          <span>GitHub Pages hosting stays free</span>
+          <span>Free and open source</span>
+          <span>Works locally on your Mac</span>
+          <span>Free GitHub Pages hosting</span>
         </div>
         <div class="hero-note">
           <div class="mini-card">
-            <strong>Looks like a writing app</strong>
-            <p>Live WYSIWYG Markdown, local drafts, calm interface, no browser tab chaos.</p>
+            <strong>Build locally</strong>
+            <p>Write and manage your entire blog from a fast desktop app on your Mac.</p>
           </div>
           <div class="mini-card">
-            <strong>Behaves like a publishing tool</strong>
-            <p>Connect GitHub once, then write and publish from the same place.</p>
+            <strong>Publish globally</strong>
+            <p>Send your finished blog to GitHub Pages and make it available to anyone.</p>
           </div>
         </div>
       </div>
@@ -772,7 +880,7 @@
             <span class="status-dot"></span>
             <strong>Publishing live...</strong>
           </div>
-          <p>One click to GitHub Pages, zero friction from draft to production.</p>
+          <p>One click takes your post from draft to live on your blog.</p>
         </div>
       </div>
     </div>
@@ -781,13 +889,13 @@
   <section class="proof-strip">
     <div class="container proof-panel">
       <div class="proof-item">
-        <div><b>Own your files</b><p>Every post stays as plain Markdown on your Mac.</p></div>
+        <div><b>Manage your blog locally</b><p>Keep drafts and published posts together on your own Mac.</p></div>
       </div>
       <div class="proof-item">
-        <div><b>Own your site</b><p>Your published blog lives on GitHub Pages, not inside someone else's platform.</p></div>
+        <div><b>Publish a complete blog</b><p>Thooval turns your posts into a fast blog ready for the internet.</p></div>
       </div>
       <div class="proof-item">
-        <div><b>Keep the stack small</b><p>No Ruby setup, no build pipeline babysitting, no monthly hosting tool bill.</p></div>
+        <div><b>Use the GitHub you already have</b><p>Connect your account once, then publish without a separate hosting service.</p></div>
       </div>
     </div>
   </section>
@@ -796,27 +904,27 @@
     <div class="container">
       <div class="section-intro">
         <div class="section-kicker">Why it exists</div>
-        <h2>The gap is not writing. The gap is getting from draft to live post.</h2>
-        <p>Typora, iA Writer, and Obsidian are great places to write. Jekyll, Ghost, and WordPress are ways to publish. The awkward part is having to stitch those worlds together every time you want to ship a post.</p>
+        <h2>Your blog can live on your Mac—not inside another platform.</h2>
+        <p>Thooval brings content management, writing, and publishing into one desktop app. Your posts stay local, your blog belongs to you, and GitHub Pages puts it online.</p>
       </div>
       <div class="split-panel">
         <div class="workflow-card bad">
-          <h3>What the old workflow feels like</h3>
+          <h3>The hosted-platform way</h3>
           <ol>
-            <li><span>1.</span> Write in one app.</li>
-            <li><span>2.</span> Export or move files around.</li>
-            <li><span>3.</span> Open a generator, terminal, or CMS.</li>
-            <li><span>4.</span> Fix the part that broke this time.</li>
-            <li><span>5.</span> Push and wait to see if the site updates.</li>
+            <li><span>1.</span> Create another platform account.</li>
+            <li><span>2.</span> Write inside a browser dashboard.</li>
+            <li><span>3.</span> Store your content on their system.</li>
+            <li><span>4.</span> Pay for hosting or platform features.</li>
+            <li><span>5.</span> Depend on that platform to stay online.</li>
           </ol>
         </div>
         <div class="workflow-card good">
-          <h3>What Thooval is trying to make normal</h3>
+          <h3>The Thooval way</h3>
           <ul>
-            <li><span>1.</span> Open the editor.</li>
+            <li><span>1.</span> Open Thooval.</li>
             <li><span>2.</span> Write the post.</li>
             <li><span>3.</span> Click Publish.</li>
-            <li><span>4.</span> Go back to writing the next thing.</li>
+            <li><span>4.</span> Share your live blog.</li>
           </ul>
         </div>
       </div>
@@ -827,29 +935,29 @@
     <div class="container">
       <div class="section-intro">
         <div class="section-kicker">What you get</div>
-        <h2>A focused toolchain for a very specific kind of blog.</h2>
-        <p>Thooval is not trying to be a note-taking app, a visual website builder, or a giant publishing platform. It is a Mac app for people who want a straightforward GitHub Pages blog.</p>
+        <h2>Everything your developer blog needs, in one desktop app.</h2>
+        <p>Create content locally, keep your blog organized, and publish through infrastructure developers already trust.</p>
       </div>
       <div class="feature-grid">
         <article class="feature-card">
-          <div class="feature-icon">A</div>
-          <h3>Typora-like writing feel</h3>
-          <p>Live WYSIWYG Markdown so the writing experience feels clean, direct, and less like editing source code.</p>
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+          <h3>Write without distractions</h3>
+          <p>A visual editor gives you a clean writing experience without exposing the formatting underneath.</p>
         </article>
         <article class="feature-card">
-          <div class="feature-icon">B</div>
-          <h3>One-click GitHub Pages publish</h3>
-          <p>Generate and push the site from the app instead of wiring together a separate terminal workflow.</p>
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h6"/></svg></div>
+          <h3>Manage posts and drafts</h3>
+          <p>Create new posts, save drafts automatically, and decide exactly what appears on your live blog.</p>
         </article>
         <article class="feature-card">
-          <div class="feature-icon">C</div>
-          <h3>Local-first file ownership</h3>
-          <p>Your posts remain plain <code>.md</code> files in folders you control, which means no lock-in to a hosted database.</p>
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M20 15v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-4"/></svg></div>
+          <h3>Publish through GitHub</h3>
+          <p>Connect your account, choose or create a repository, and publish the generated blog in one click.</p>
         </article>
         <article class="feature-card">
-          <div class="feature-icon">D</div>
-          <h3>Built-in blog extras</h3>
-          <p>Google Analytics and Giscus support are part of the product so you do not need a plugin maze for basics.</p>
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Own your content and blog</h3>
+          <p>Your posts remain as portable files on your Mac, while the published blog lives in a repository you control.</p>
         </article>
       </div>
     </div>
@@ -859,24 +967,24 @@
     <div class="container">
       <div class="section-intro">
         <div class="section-kicker">Start here</div>
-        <h2>Pick the path that matches how you think about the problem.</h2>
-        <p>If you are comparing editors, looking for a GitHub Pages workflow, or just trying to understand whether this is a fit, these are the best entry points.</p>
+        <h2>Start the developer blog you keep postponing.</h2>
+        <p>Whether you are creating your first blog or simplifying an existing workflow, Thooval keeps the entire process on your desktop.</p>
       </div>
       <div class="route-grid">
         <article class="route-card">
-          <h3>I want the GitHub Pages workflow</h3>
-          <p>Start with the product page that shows the setup model and the publishing flow.</p>
-          <a href="use-cases/github-pages-blog/index.html">Open the GitHub Pages use case</a>
+          <h3>I want to start my developer blog</h3>
+          <p>See how Thooval takes you from a blank page to a blog you can share.</p>
+          <a href="use-cases/github-pages-blog/index.html">See the publishing workflow</a>
         </article>
         <article class="route-card">
-          <h3>I am comparing against Typora</h3>
-          <p>Start with the most natural alternative page if you already love the writing experience and want a publish path.</p>
-          <a href="alternatives/typora-alternative/index.html">Read the Typora comparison</a>
+          <h3>I already write in another app</h3>
+          <p>See why combining writing and publishing makes it easier to keep your blog active.</p>
+          <a href="alternatives/typora-alternative/index.html">See why Thooval is different</a>
         </article>
         <article class="route-card">
-          <h3>I want practical guides first</h3>
-          <p>Start with the setup and comparison guides if you want to evaluate the stack before buying anything.</p>
-          <a href="blog/index.html">Browse the guides</a>
+          <h3>I want to learn before I start</h3>
+          <p>Browse practical guides for starting, growing, and owning your developer blog.</p>
+          <a href="blog/index.html">Explore the guides</a>
         </article>
       </div>
     </div>
@@ -886,50 +994,55 @@
     <div class="container fit-grid">
       <div class="fit-card">
         <div class="section-kicker">Best fit</div>
-        <h3>Who Thooval is really for</h3>
+        <h3>Built for developers with something to share</h3>
         <ul class="fit-list">
           <li>
             <b>01</b>
             <div>
-              <span>Mac users who want a personal site on GitHub Pages</span>
-              <p>You already like the idea of a repo-backed blog and want the easiest path to maintain it.</p>
+              <span>Developers sharing what they learn</span>
+              <p>Turn solutions, lessons, and hard-won experience into posts that help other people.</p>
             </div>
           </li>
           <li>
             <b>02</b>
             <div>
-              <span>People who care about the writing experience</span>
-              <p>You do not want to draft in a clunky CMS editor just to get a post online.</p>
+              <span>Indie hackers building in public</span>
+              <p>Share progress, decisions, and launches without adding another service to your stack.</p>
             </div>
           </li>
           <li>
             <b>03</b>
             <div>
-              <span>Developers, indie hackers, and technical writers</span>
-              <p>You want a small, durable workflow that keeps ownership of both files and published site.</p>
+              <span>Open-source maintainers and educators</span>
+              <p>Publish updates, tutorials, and deeper explanations from one dependable place.</p>
             </div>
           </li>
         </ul>
       </div>
 
-      <aside class="pricing-card" id="pricing">
-        <div class="section-kicker">Pricing</div>
-        <h3>Try for free. Own it forever.</h3>
+      <aside class="pricing-card" id="download">
+        <div class="section-kicker">Free and open source</div>
+        <h3>Your blog without a software or hosting bill.</h3>
         <div class="price">
           <small>$</small>
-          <strong>15</strong>
+          <strong>0</strong>
         </div>
-        <p class="pricing-note">Full-featured 7-day trial available. No credit card required to start writing.</p>
+        <p class="pricing-note">Thooval is free to download, use, inspect, and modify. GitHub Pages hosts public blogs without a hosting fee.</p>
         <ul class="pricing-list">
-          <li>Live Markdown editor</li>
-          <li>GitHub Pages publishing</li>
-          <li>Local file ownership</li>
-          <li><b>7-day free trial included</b></li>
-          <li>All future updates included</li>
+          <li>Focused writing app</li>
+          <li>One-click publishing</li>
+          <li>Your content stays yours</li>
+          <li>Local files you control</li>
+          <li><b>No subscription or license key</b></li>
         </ul>
         <div style="display: flex; flex-direction: column; gap: 0.8rem;">
-          <a href="https://thooval.lemonsqueezy.com/checkout/buy/d2df0a08-9412-4730-8147-a3fbfa86993d" class="cta cta-primary" style="width: 100%;">Buy Lifetime License</a>
-          <a href="https://github.com/akhilkurisinkal/thooval-releases/releases/download/v.1.0.0/Thooval_1.0.0_universal.dmg" class="cta cta-secondary" style="width: 100%;">Download Free Trial</a>
+          <a href="https://github.com/Thooval/thooval-macos/releases/download/v0.1.0/Thooval_0.1.0_universal.dmg" class="cta cta-primary" style="width: 100%;">Download Free</a>
+          <a href="https://github.com/Thooval/thooval-macos" class="cta cta-secondary cta-github" style="width: 100%;" aria-label="View Thooval source code on GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2.24c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.39.97.1-.75.4-1.27.74-1.56-2.57-.29-5.27-1.29-5.27-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.16 1.18A10.98 10.98 0 0 1 12 6.08c.98 0 1.95.13 2.87.39 2.19-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.42-2.71 5.4-5.29 5.69.42.36.79 1.07.79 2.16v3.25c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/>
+            </svg>
+            View on GitHub
+          </a>
         </div>
       </aside>
     </div>
@@ -948,14 +1061,14 @@
           </span>
           <span>Thooval</span>
         </a>
-        <p>A calmer publishing workflow for Mac users who want a GitHub Pages blog without the usual setup baggage.</p>
+        <p>A free, open-source desktop blogging app for developers and indie founders. Build locally and publish through GitHub.</p>
       </div>
       <div class="footer-links">
         <a href="blog/index.html">Guides</a>
         <a href="alternatives/index.html">Alternatives</a>
         <a href="help.html">Help</a>
         <a href="terms.html">Terms</a>
-        <a href="refund.html">Refunds</a>
+        <a href="https://github.com/Thooval/thooval-macos">GitHub</a>
         <a href="mailto:support@thooval.ink?subject=Thooval%20Support">Contact</a>
       </div>
     </div>
